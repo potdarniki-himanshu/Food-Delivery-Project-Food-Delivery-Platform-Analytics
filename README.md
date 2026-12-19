@@ -24,6 +24,9 @@ POWER BI Dashboard
 
 <img width="755" height="452" alt="image" src="https://github.com/user-attachments/assets/697ca89e-a7a8-44d4-a2d4-757de5cad409" />
 
+<img width="794" height="450" alt="image" src="https://github.com/user-attachments/assets/e17caf82-8a25-4cff-b308-736c85590ce3" />
+
+
 
 
 
