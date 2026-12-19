@@ -8,3 +8,6 @@ Power BI: Data modeling, interactive dashboard development, KPI visualization, a
 
 DAX: Created calculated measures to track key performance indicators (KPIs), including total orders, revenue, average order value, and delivery performance.
 
+POWER BI Dashboard
+
+<img width="822" height="462" alt="image" src="https://github.com/user-attachments/assets/160259c9-322d-4c28-a87e-8b2ca1d5e54c" />
